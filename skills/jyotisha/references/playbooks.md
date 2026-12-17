@@ -2,7 +2,7 @@
 
 Read the section for the question asked. Each says what to ask first, what to read, which sign and star features
 narrow it, how to time it, and the question that narrows it with the user. Every reading still rests on the lagna and
-its lord, the Moon and the dasa running, and every answer opens with the chart facts (SKILL.md, "How an answer looks").
+its lord, the Moon and the dasa running, and every answer leads with the reading, the values beside each point (SKILL.md, "How an answer looks").
 Houses are bhavas: from the lagna by the account's house system, and from the Moon as well (for work, also from the
 Sun) by its system for grahas: `bhava_reading` with from.
 
@@ -81,17 +81,18 @@ A past event · Matching · Muhurta · Prasna · One graha, one yoga · The whol
 - **Signs and stars**: the 2nd and 11th's sign kinds (fixed: accumulates; movable: comes and goes) and elements; their
   cusps' stars and goods.
 - **Timing**: periods of the 2nd and 11th lords and of the yoga's grahas; Jupiter over the 2nd or 11th.
-- **Care**: no advice on what to buy or sell; a financial adviser for that.
+- **Care**: no advice on what to buy or sell; a financial adviser for that (sensitive-topics.md).
 
 ## Children
 
-- **Ask first**: married or trying; the age matters.
+- **Follow references/children.md**: the marriage first (its range, checked with the user), the partner's chart, then
+  the Tajaka years of the window one by one. Do these steps unasked.
 - **Houses**: the 5th; the 9th (5th from the 5th).
 - **Karakas**: Jupiter; the putrakaraka.
 - **Vargas**: D-7, by the account's variant (name it: variants count the even signs differently).
 - **Timing**: periods of the 5th lord, Jupiter, the putrakaraka; Jupiter over the 5th, its lord or natal Jupiter; the
   Tajaka year's children's saham.
-- **Care**: never the number or sex of children; for health and fertility, a doctor.
+- **Number and sex**: as "most likely" (children.md). For fertility and health, a doctor; end with the note.
 
 ## Education and learning
 
@@ -104,8 +105,8 @@ A past event · Matching · Muhurta · Prasna · One graha, one yoga · The whol
 
 ## Health
 
-- **Care first**: tendencies and periods that need care; never a disease, a date of illness or a span of life. A doctor
-  for anything real.
+- **Care first**: body areas and kinds of complaint as tendencies, periods that need care as ranges, a life span as
+  its class and range of years (sensitive-topics.md); never a date of death. A doctor for anything real.
 - **Houses**: the 1st and its lord (body, vitality), 6th (illness), 8th (chronic, sudden), 12th (hospital, sleep); the
   Moon (the mind), the Sun (vitality).
 - **Body**: the sign on a troubled house, or of a troubled graha, is the part of the body (signs-and-stars.md, table 2).

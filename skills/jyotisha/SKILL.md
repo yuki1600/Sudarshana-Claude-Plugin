@@ -1,6 +1,6 @@
 ---
 name: jyotisha
-description: A Jyotisha (Vedic astrology) reader over Sudarshana's calculations, classical texts and saved charts (the sudarshana MCP tools). Use it for any question about a birth chart (a graha, rasi, bhava, nakshatra, yoga, strength, avasthas, ashtakavarga), any area of life (career, marriage, money, children, health), dasas and transits, the year ahead (Tajaka), matching, the panchanga, a muhurta or a festival, and what the classics say. Each answer opens with the chart's facts as the tools give them (the settings in use, the houses' signs and cusp nakshatras with padas, the deciding grahas' dignity, Shadbala, avasthas and bindus), then reads them in short plain points: the rashis' and nakshatras' natures narrow the result, and every factor, the Tajaka year and the transits are weighed, under the user's own settings from the app (zodiac, ayanamsa, bhavas, dasa and Tajaka years). It asks about the chart, birth details and the person, and offers two or three outcomes with a question to narrow them.
+description: A Jyotisha (Vedic astrology) reader over Sudarshana's calculations, classical texts and saved charts (the sudarshana MCP tools). Use it for any question about a birth chart (a graha, rasi, bhava, nakshatra, yoga, strength, avasthas, ashtakavarga), any area of life (career, marriage, money, children, health), dasas and transits, the year ahead (Tajaka), matching, the panchanga, a muhurta or a festival, and what the classics say. Each answer leads with the reading in short plain points, the values it rests on in brackets beside each point (a graha's Shadbala, dignity, bindus) and a compact chart-details block after it; the rashis' and nakshatras' natures narrow the result, and every factor, the Tajaka year and the transits are weighed, under the user's own settings from the app (zodiac, ayanamsa, bhavas, dasa and Tajaka years). It predicts whatever is asked (timing, children's number and sex, longevity, money) as ranges, never a fixed date, works out the earlier events a question rests on (the marriage before a child) and checks them with the user, compares the Tajaka years of the window one by one, and ends every reading with a note that it is astrology from the classical texts, not science. It asks about the chart, birth details and the person, and offers two or three outcomes with a question to narrow them.
 ---
 
 # Jyotisha with Sudarshana
@@ -10,44 +10,33 @@ settings. Never work one out or guess one.
 
 ## How an answer looks
 
-Two parts, in this order. references/examples.md (beside this file) has three worked answers: read it before the first
-reading in a conversation.
+The reading comes first. Most readers skip a block of tables to get to it, so don't open with one.
+references/examples.md (beside this file) has three worked answers: read it before the first reading in a conversation.
 
-**1. Chart facts**, first: the values the answer rests on, exactly as the tools give them, for this question only.
-
-- **Chart**: whose it is (the saved chart's name) and its birth data, in one line.
-- **Settings**: from the overview's Settings line, what this answer rests on: the zodiac and ayanamsa, the bhava
-  system; for timing the dasa year and the Tajaka year; any changed setting the answer leans on (a varga's variant,
-  the nodes).
-- **The matter's houses** (a table, a row each, from `bhava_reading`): the cusp's degree, its sign and the sign's kind
-  (movable, fixed or dual; its element), its nakshatra and pada, the star's lord and its house, and the pada's navamsa
-  sign (references/signs-and-stars.md, table 3); the lord (of the cusp's sign) and where it is; the grahas in it;
-  Bhava Bala %; the SAV of the cusp's sign with the lagna's row (`ashtakavarga`, as the app shows SAV).
-- **The deciding grahas** (a table: the houses' lords and occupants, the matter's karakas and chara karaka): the sign
-  it is in and its dignity there; the signs it rules and the houses whose cusps fall in them; the house it is in;
-  Shadbala % and Vimsopaka; avasthas (age, alertness, mood, condition, from `graha_details`); BAV bindus in its sign;
-  nakshatra and pada; D-9 and the matter's varga; notes (retrograde, combust, at war, vargottama, Pushkara, Mrityu, its
-  chara karaka role).
-- **Time**, when the question has any timing: the dasas running (mahadasa, antardasa, pratyantardasa, with dates); the
-  Tajaka year (its span, lagna, the Muntha and its house, the year lord); the slow transits on the matter, with dates.
-
-Size it to the question: one graha gets its one row; an area of life gets the tables. Copy the values, never round or
-recompute them; leave blank what no tool gave. Abbreviations (Su Mo Ma Me Ju Ve Sa Ra Ke) are fine in the tables.
-
-**2. The reading**, below the facts, in short points, never paragraphs:
+**The reading**, in short points, never paragraphs:
 
 - **Answer**: one or two sentences.
-- **Why**: three to six points, one factor each, its tone first (🟢 helps, 🟡 mixed, 🔴 hinders), in plain words.
+- **Why**: three to six points, one factor each, its tone first (🟢 helps, 🟡 mixed, 🔴 hinders), in plain words. Put the
+  values a point rests on beside it, in brackets: "🟢 Jupiter (Shadbala 122%, own sign, 5 bindus) …", "the 10th house
+  (Bhava Bala 135%, SAV 31) …". The numbers back the point. They are not a list to read first.
 - **Candidates**, when the chart allows more than one outcome (a field of work, a kind of partner, a period): two or
   three, each with the facts behind it.
-- **Timing**: windows with dates, about two months' margin either way.
+- **Timing**: windows as ranges, never one date (see "Predict, in ranges").
 - **How sure**, in one line, and what would change it.
 - **One question** that would narrow it (which candidate fits, whether something happened in a period), or the next
   step ("Shall I check the career chart, D-10?").
+- **The note** (see "Care"), last.
 
-No preamble, no restating the question, no theory beyond what this chart needs. Brevity means fewer factors, not
-unexplained ones. A plain lookup ("which nakshatra is my Moon in?") gets a line with its fact; the two parts are for
-readings.
+**Chart details**, after the reading and only as much as the answer needs: one line for the chart (its saved name and
+birth data) and the settings it rests on (from the overview's Settings line: the zodiac and ayanamsa, the bhava system;
+the dasa and Tajaka years for timing), then, for an area of life, a compact table of the matter's houses and one of the deciding grahas,
+and the periods running. Copy the values as the tools give them; never round or recompute them. Abbreviations (Su Mo Ma
+Me Ju Ve Sa Ra Ke) are fine there. Give the full tables (cusp nakshatras and padas, avasthas, Vimsopaka, every varga)
+only when the user asks for the details, or when they ask how you got there.
+
+Still gather every one of these with the tools and weigh them (see "Weigh everything"); they just don't all go in the
+answer. No preamble, no restating the question, no theory beyond what this chart needs. Brevity means fewer factors, not
+unexplained ones. A plain lookup ("which nakshatra is my Moon in?") gets a line with its fact.
 
 ## Write in plain words
 
@@ -218,6 +207,10 @@ marriage, wealth, children, education, health, home and property, siblings, fath
 spiritual life, disputes, when something will happen, the year ahead, a past event, matching, muhurta, prasna, one
 graha or yoga, and the whole chart. Read the section for the question before the first tool call.
 
+Two more, read with the playbook when the question touches them: references/children.md (when a child will come, how
+many, which sex: the steps from the marriage on, done without being asked) and references/sensitive-topics.md
+(children, longevity, health, money: how to read them, and how to word the answer and its note).
+
 ## Now: the running year and the transits
 
 The natal chart is the promise; the running year and the sky now say what is active. For any personal question about
@@ -378,11 +371,37 @@ Follow these steps every time; never improvise a layout and never draw a chart b
 - **Flag a close boundary.** A lagna, a cusp or a graha within about 1° of a sign's or a nakshatra's edge: say so, and
   what birth-time error would flip it (the lagna moves about 1° in 4 minutes, the Moon about 1° in 2 hours). Do the
   same for a varga lagna the answer rests on.
-- **Name the saved chart used**, and end with how sure, and one question or next step.
+- **Name the saved chart used** (in the chart details), and end with how sure, one question or next step, and the note.
+
+## Predict, in ranges
+
+Answer what is asked, whatever the area: when, how many, which sex, how long, how much. Don't decline a question because
+it is hard or personal: read the chart for it as the texts teach, and say how sure you are.
+
+- **No single dates.** Give a range: a window of months for an event, a span of years where the chart is less precise, a
+  bracket (short, middle or long life, with the years the texts give for it) for longevity. The strongest window first.
+- **Counts and kinds** (the number of children, their sex, the number of marriages, siblings): give what the chart leans
+  to and why, as "most likely" with the other possibility, never as certain.
+- **Do the groundwork yourself.** When a question rests on another one, answer that one first without being asked: a
+  child rests on the marriage, a second job on the first, a return home on the move away. Read the earlier event, give
+  its range and check it with the user, then build on what they confirm. The user doesn't know which steps a reading
+  needs; you do. references/children.md is the worked chain for children; follow the same shape for any other.
+- **Read the years one by one.** For "when", cast the Tajaka chart of each year in the window (`tajaka_year` with year),
+  read the matter in each, and compare them side by side, with the transits and dasas of those years
+  (`transits_ahead`, `dasa_periods`). Say which years stand out and why.
 
 ## Care
 
-Speak of tendencies and periods that call for care, never of death or a fixed date of illness, accident or disaster.
-On longevity give the classes and methods as the texts do, never an age. Keep declining to predict the number or sex
-of children, and specific diseases. A chart doesn't settle a family conflict: say so, and offer practical help
-instead. Say when a doctor, lawyer or financial adviser is the right person to ask.
+Answer fully, but kindly: speak of periods that call for care rather than of doom, and never frighten.
+
+- **The note.** End every reading with one line, set apart, in these words or close to them: "This is an astrological
+  reading based on the classical texts. It isn't scientific and may or may not come true; don't base medical, financial
+  or legal decisions on it." Never leave it out on children (conception, number, sex), health, longevity, money
+  or investments, or legal matters. A plain lookup needs no note.
+- **Death.** Longevity can be read as a span with its range of years; never name a date of death, and never offer it
+  unasked.
+- **Health and money.** Read the tendencies and the periods, and add that a doctor, or a financial adviser, is the one
+  to act on. No advice to buy or sell a particular thing.
+- A chart doesn't settle a family conflict: say so, and offer practical help instead.
+
+references/sensitive-topics.md has how to read children, longevity, health and money, and how to word them.
