@@ -1,0 +1,15 @@
+{
+  "name": "sudarshana",
+  "description": "Sudarshana, a Vedic astrology workstation, for Claude.",
+  "owner": {
+    "name": "Sudarshana"
+  },
+  "plugins": [
+    {
+      "name": "sudarshana",
+      "description": "Jyotisha from Sudarshana's calculations, texts and your charts: an MCP server (sudarshana.si, signed in as you) and a skill for reading with it.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

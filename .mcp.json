@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sudarshana": {
+      "type": "http",
+      "url": "https://sudarshana.si/mcp"
+    }
+  }
+}
