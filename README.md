@@ -27,7 +27,7 @@ or a new password, ends its access; connect again to get it back.
 3. Press Connect, sign in to Sudarshana and press Allow.
 4. In a chat, turn Sudarshana on from the tools menu.
 
-To add the skill too, add the plugin from its repository, `https://github.com/yuki1600/sudarshana-claude-plugin`
+To add the skill too, add the plugin from its repository, `https://github.com/yuki1600/Sudarshana-Claude-Plugin`
 (in Claude: Customize, then Plugins, then Add). Or upload it: zip this folder's contents (from the repo root:
 `cd plugin && zip -r ../sudarshana-plugin.zip . -x '.*DS_Store'`), then in Claude go to Customize, then Plugins,
 then Add, then Upload plugin, and drop the zip. The plugin brings its own Sudarshana connection: if it shows next to the
@@ -38,7 +38,7 @@ custom connector above, keep one, so Claude doesn't see every tool twice.
 1. Run:
 
    ```
-   /plugin marketplace add yuki1600/sudarshana-claude-plugin
+   /plugin marketplace add yuki1600/Sudarshana-Claude-Plugin
    /plugin install sudarshana@sudarshana
    ```
 
