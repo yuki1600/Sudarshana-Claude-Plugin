@@ -1,9 +1,7 @@
 # Sensitive topics: how to read and word them
 
-Answer these fully, as the texts teach, but as ranges and tendencies, with care. Every reading ends with the note:
-
-> This is an astrological reading based on the classical texts. It isn't scientific and may or may not come true;
-> don't base medical, financial or legal decisions on it.
+Answer these fully, as the texts teach, but as ranges and tendencies, with care. Every reading ends with the note
+(answering.md, Care).
 
 ## Children
 
