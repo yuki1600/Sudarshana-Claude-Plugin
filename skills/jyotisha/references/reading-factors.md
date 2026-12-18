@@ -83,15 +83,18 @@ SKILL.md ("How to reason through any question") applied to a count. Common Paras
 
    | Male | Female | Neuter |
    |---|---|---|
-   | Sun, Mars, Jupiter; Ketu counts with Mars | Moon, Venus | Mercury, Saturn, Rahu |
+   | Sun, Mars, Jupiter, Ketu | Moon, Venus, Rahu | Mercury, Saturn |
 
    a. **List every pointer first**, a table for each chart, a row for each:
       - the grahas in the matter's house;
       - the grahas aspecting it, with their virupas (`chart_table` aspects);
       - the house lord; in the varga, both the varga's own house lord and where the natal house lord falls, with the
-        grahas that join it there;
-      - the natural karaka and the chara karaka, in each chart.
-   b. **Resolve every neuter graha in each chart on its own**: it takes the sex of the grahas conjoined with it first,
+        grahas that join it there.
+
+      A karaka is not a pointer by its own sex: Mars as bhratrikaraka, Jupiter as putrakaraka or a chara karaka says
+      whether the matter is promised (stage 1), not that the sibling or child is a boy. It counts for the sex only when
+      it is in the house, aspects it or rules it, like any other graha.
+   b. **Resolve Mercury and Saturn in each chart on its own**: it takes the sex of the grahas conjoined with it first,
       else of those aspecting it; only when none, its sign (odd male, even female). Its sex can differ between charts.
    c. **Weigh by judgement, not a formula**: a stronger graha (Shadbala % of its required rupas) and a fuller aspect
       (its virupas) count for more. No fixed weights have been tested, so never invent a score; show the table and say
