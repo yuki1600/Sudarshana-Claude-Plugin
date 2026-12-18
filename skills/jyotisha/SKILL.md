@@ -91,7 +91,7 @@ its strength. Never one alone (references/reading-factors.md).
 
 | The question is about | Tools |
 |---|---|
-| Finding a chart | `list_charts` (a saved one; source library for a famous one), `open_chart` (chart "open": the one in the app), `find_place` then `cast_chart` (a birth you are told; no date: now, for a prasna), `save_chart` (only when asked) |
+| Finding a chart | `list_charts` (a saved one, with its folder, or one folder's charts; source library for a famous one), `open_chart` (chart "open": the one in the app), `find_place` then `cast_chart` (a birth you are told; no date: now, for a prasna), `save_chart` (only when asked; its folder saves it into one), `move_chart` (a saved chart to another folder, only when asked) |
 | A graha, a bhava or an area of life | `graha_details`, `bhava_reading`, `divisional_chart`, `yogas` |
 | Special points, chara karakas, KP | `positions` (upagrahas, special lagnas, sphutas, chara karakas), `kp` |
 | Strength, special degrees | `strengths`, `ashtakavarga`, `chart_table` (aspects, combustion, yuddha, karakas, Pushkara and Mrityu bhagas, sahams …) |
