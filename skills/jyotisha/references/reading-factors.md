@@ -93,8 +93,9 @@ SKILL.md ("How to reason through any question") applied to a count. Common Paras
       - the natural karaka and the chara karaka, in each chart.
    b. **Resolve every neuter graha in each chart on its own**: it takes the sex of the grahas conjoined with it first,
       else of those aspecting it; only when none, its sign (odd male, even female). Its sex can differ between charts.
-   c. **Weigh**: a graha in the house, the lord and a karaka count 100 × its Shadbala % of its required rupas; an aspect
-      counts its virupas × that Shadbala %. Rahu takes Saturn's Shadbala, Ketu Mars's.
+   c. **Weigh by judgement, not a formula**: a stronger graha (Shadbala % of its required rupas) and a fuller aspect
+      (its virupas) count for more. No fixed weights have been tested, so never invent a score; show the table and say
+      which side leans and why.
    d. **Verdict only when both tables are complete.** The heavier side gives the sex; a close balance is said so. A
       varga with pointers on both sides is "split", not "against".
 
