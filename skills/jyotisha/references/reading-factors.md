@@ -69,14 +69,14 @@ Then:
 
 ## Whether, how many, which kind
 
-For questions about siblings, children, marriages or anything else that can be counted. Common Parashari practice; no
-verse has been checked.
+For questions about siblings, children, marriages or anything else that can be counted. These are the stages of
+SKILL.md ("How to reason through any question") applied to a count. Common Parashari practice; no verse has been checked.
 
 1. **A known fact first.** Ask whether the user knows it. A fact beats any reading, and tests the birth time.
-2. **Whether, before what kind.** Judge the house's lord, its natural karaka and its chara karaka first. A weak lord and
-   karaka (combust, debilitated, Mrita or Vriddha, in a dusthana) deny or reduce, even with grahas in the house.
-3. **Then the occupants and aspects.** Malefics in a house of people (the 3rd, the 5th) give drive but reduce their
-   number; benefics and benefic aspects add.
+2. **Whether, before what kind (stage 1).** Judge the house's lord, its natural karaka and its chara karaka first. A weak
+   lord and karaka (combust, debilitated, Mrita or Vriddha, in a dusthana) deny or reduce, even with grahas in the house.
+3. **Then the occupants and aspects (stage 2).** Malefics in a house of people (the 3rd, the 5th) give drive but reduce
+   their number; benefics and benefic aspects add.
 4. **A graha speaks for its own houses first.** Read an occupant for the houses it rules before the house it sits in.
 5. **Sex**: by the strongest graha tied to the house (in it, aspecting it, or its lord).
 

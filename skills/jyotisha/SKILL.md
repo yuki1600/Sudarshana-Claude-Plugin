@@ -23,11 +23,39 @@ in references/ (the last table says which file to read when).
 
 1. **Find the chart**, and decide whose it is from its name, sex and birth data, not from "my".
 2. **Ask the context** that would change the answer: what they do now, what they are deciding, their status.
-3. **The framework** (next section), for every reading.
-4. **The playbook** for the area asked (references/playbooks.md): its houses, karakas, vargas, signs and stars.
+3. **The framework** (below), for every reading.
+4. **Reason in stages** (next section), with the area's playbook (references/playbooks.md).
 5. **Any "when" or "this year"**: references/timing.md, every step. Required, on the first answer.
 6. **Check** doubtful points against the classics (references/sources.md).
 7. **Write** it in the answer form (below; references/answering.md).
+
+## How to reason through any question
+
+Work in stages, in order. Each stage rests on the one before.
+
+| Stage | It answers | Read |
+|---|---|---|
+| 1. Promise | does the chart give it at all, and how strongly | the matter's house (Bhava Bala, SAV); its lord, by the four factors; its natural karaka and its chara karaka; the Moon (the same house from it); the matter's varga (its lagna and lord, where the natal lord falls in it, its house of the matter); whether a dasa linked to the matter comes at a fitting age |
+| 2. Complications | what spoils, delays, divides or repeats it | grahas in and aspecting the house; the lord or karaka combust, debilitated, in a dusthana; yogas for it, good and bad (`yogas`, `knowledge_search`); doshas with their cancellations |
+| 3. Kind | what it looks like: the person, the field, the place | the house's sign and cusp star; the lord's and the karaka's signs and stars; the varga's house of the matter |
+| 4. When | the window | references/timing.md |
+| 5. Deeper | asked in follow-ups | finer vargas, KP, sahams, other dasa systems, the classics' detail |
+
+- **A later stage never overrides an earlier one.** Grahas in a house don't give what its lord and karaka deny; a good
+  description doesn't make a weak promise strong.
+- **Gather all of stage 1 for every question, however narrow.** Never conclude from the house's occupants alone.
+- **The first answer**: stages 1 and 2 (and 4 for a "when"). Offer 3 and 5 as the next step, unless the question asks for them.
+- **A known fact beats the reading**: ask first when the user may know (married? siblings? children?). It also tests
+  the birth time.
+- Counts and sex (how many siblings, which sex of child): reading-factors.md, "Whether, how many, which kind".
+
+Example, "Will I marry?":
+1. Promise: the 7th (Bhava Bala, SAV), the 7th lord, Venus, the darakaraka (Jupiter too for a woman), the Moon; the D-9's
+   lagna and lord, the 7th lord's place in the D-9, its 7th; a dasa of these lords at a marriageable age.
+2. Complications: grahas in and aspecting the 7th; combinations for more than one marriage or a troubled one; Kuja dosha
+   with its cancellations.
+3. Kind (later, or when asked): the spouse and the marriage, from the 7th's sign and star, the 7th lord's and Venus's
+   signs, the D-9's 7th.
 
 ## The framework: before reading any chart
 
