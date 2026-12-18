@@ -119,9 +119,23 @@ Matching · Muhurta · Prasna · One graha, one yoga · The whole chart
 
 | | |
 |---|---|
+| Ask first | whether the user knows the person's siblings. A known fact beats any reading, and tests the birth time |
 | Houses | the 3rd (younger), 11th (elder) |
-| Karakas | Mars; the bhratrikaraka |
+| Karakas | Mars (younger); Jupiter (elder); the bhratrikaraka |
 | Vargas | D-3, by the account's variant |
+| Timing | timing.md, with: the 3rd and 11th lords, Mars, the bhratrikaraka; Bhratru saham; area Siblings |
+
+Decide in this order (reading-factors.md, "Whether, how many, which kind"). This is common Parashari practice; no verse
+has been checked:
+
+| Step | Rule |
+|---|---|
+| 1. Younger: do they exist? (3rd) | Judge the 3rd lord, Mars and the bhratrikaraka before the grahas in the house. A weak 3rd lord and a weak Mars (combust, debilitated, Mrita or Vriddha, in a dusthana) mean few or no younger siblings, even with grahas in the 3rd |
+| 2. Malefics in the 3rd | Rahu, Saturn, Ketu there give courage and drive but reduce younger siblings |
+| 3. Elder: do they exist? (11th) | A strong 11th (Bhava Bala), a strong lord, a strong Jupiter and benefic aspects point to elder siblings, even when the house is empty |
+| 4. Whose houses a graha speaks for | A graha speaks for the houses it rules first: the 7th lord in the 3rd talks of marriage and effort before siblings |
+| 5. Sex | By the strongest graha tied to that side (in it, aspecting it, or its lord) |
+| 6. How many | Only after steps 1–3. Mars's bindus in the 3rd sign (`ashtakavarga`) are a cross-check; they never decide on their own |
 
 ## Father, fortune, teachers
 

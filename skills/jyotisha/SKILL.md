@@ -111,7 +111,7 @@ Plain words: grahas and signs in full in the reading, each term glossed once (re
 | references/examples.md | before the first reading in a conversation |
 | references/playbooks.md | any area of life: the section for it, before the first tool call |
 | references/timing.md | any "when", "this year", or a past event's date |
-| references/reading-factors.md | weighing a graha, a bhava, a rasi, a varga; any question about the settings |
+| references/reading-factors.md | weighing a graha, a bhava, a rasi, a varga; whether, how many, which sex (siblings, children, marriages); any question about the settings |
 | references/answering.md | writing the answer; asking; whose chart; care and the note |
 | references/children.md | when a child will come, how many, which sex |
 | references/sensitive-topics.md | children, longevity, health, money, marriage troubles |

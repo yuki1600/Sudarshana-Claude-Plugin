@@ -67,6 +67,26 @@ Then:
 - Its lord and that lord's condition; its kind, element, and day or night strength.
 - Its occupants and aspects; the houses it falls in from the lagna and the Moon; its SAV.
 
+## Whether, how many, which kind
+
+For questions about siblings, children, marriages or anything else that can be counted. Common Parashari practice; no
+verse has been checked.
+
+1. **A known fact first.** Ask whether the user knows it. A fact beats any reading, and tests the birth time.
+2. **Whether, before what kind.** Judge the house's lord, its natural karaka and its chara karaka first. A weak lord and
+   karaka (combust, debilitated, Mrita or Vriddha, in a dusthana) deny or reduce, even with grahas in the house.
+3. **Then the occupants and aspects.** Malefics in a house of people (the 3rd, the 5th) give drive but reduce their
+   number; benefics and benefic aspects add.
+4. **A graha speaks for its own houses first.** Read an occupant for the houses it rules before the house it sits in.
+5. **Sex**: by the strongest graha tied to the house (in it, aspecting it, or its lord).
+
+   | Male | Female | Neutral |
+   |---|---|---|
+   | Sun, Mars, Jupiter; Ketu counts with Mars | Moon, Venus | Mercury, Saturn (read the sign they are in); Rahu counts with Saturn |
+
+6. **Counts are a cross-check.** A bindu count (Mars's in the 3rd, Jupiter's in the 5th) never decides on its own.
+7. **Say how sure**: "most likely", with the other possibility.
+
 ## The vargas of the matter
 
 Read each with `divisional_chart`:
