@@ -78,11 +78,16 @@ SKILL.md ("How to reason through any question") applied to a count. Common Paras
 3. **Then the occupants and aspects (stage 2).** Malefics in a house of people (the 3rd, the 5th) give drive but reduce
    their number; benefics and benefic aspects add.
 4. **A graha speaks for its own houses first.** Read an occupant for the houses it rules before the house it sits in.
-5. **Sex**: by the strongest graha tied to the house (in it, aspecting it, or its lord).
+5. **Sex**: weigh every influence on the matter, never one graha alone: the grahas aspecting the house (give them
+   weight), those in it, its lord, and the karakas (natural and chara). Add up the male and the female side, each graha
+   by its strength (Shadbala as % of its required rupas); the heavier side gives the sex, and a close balance is said so.
 
-   | Male | Female | Neutral |
+   | Male | Female | Neuter |
    |---|---|---|
-   | Sun, Mars, Jupiter; Ketu counts with Mars | Moon, Venus | Mercury, Saturn (read the sign they are in); Rahu counts with Saturn |
+   | Sun, Mars, Jupiter; Ketu counts with Mars | Moon, Venus | Mercury, Saturn; Rahu counts with Saturn |
+
+   A neuter graha has no sex of its own: it takes the sex of the grahas conjoined with it or aspecting it (the stronger
+   side if both); only when nothing joins or aspects it, the sign it is in (odd male, even female).
 
 6. **Counts are a cross-check.** A bindu count (Mars's in the 3rd, Jupiter's in the 5th) never decides on its own.
 7. **Say how sure**: "most likely", with the other possibility.
