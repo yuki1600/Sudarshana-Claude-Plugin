@@ -51,7 +51,7 @@ Answer when asked, as "most likely", with the other possibility.
 | Question | Read |
 |---|---|
 | How many | the 5th's lord and occupants, their strength and signs; Jupiter's and the putrakaraka's strength; the D-7; the texts' rules for the number (`knowledge_search`) |
-| Which sex | weigh all the male grahas (Sun, Mars, Jupiter) against the female (Moon, Venus) tied to the 5th and the D-7's 5th: aspecting it (weigh these well), in it, its lord, Jupiter and the putrakaraka, each by its strength; the heavier side decides. Mercury and Saturn are neuter: they take the sex of the grahas joining or aspecting them, their sign only when alone (reading-factors.md). Odd signs lean to sons, even to daughters; the navamsa of the 5th lord. For a pregnancy now, a prasna (`cast_chart` with no date) beside it |
+| Which sex | weigh all the male grahas (Sun, Mars, Jupiter) against the female (Moon, Venus) tied to the 5th and the D-7's 5th: aspecting it (weigh these well), in it, its lord, Jupiter and the putrakaraka, each by its strength; the heavier side decides. Mercury, Saturn and Rahu are neuter: they take the sex of the grahas joining, else aspecting them, in each chart on its own. List every pointer in the D-1 and the D-7 (the natal 5th lord's place in the D-7 too) before the verdict (reading-factors.md, step 5). Odd signs lean to sons, even to daughters; the navamsa of the 5th lord. For a pregnancy now, a prasna (`cast_chart` with no date) beside it |
 
 - A child already born: say whether the chart agrees, and read the next one from there.
 - End with the note. For fertility or a pregnancy's health, a doctor is the one to ask.

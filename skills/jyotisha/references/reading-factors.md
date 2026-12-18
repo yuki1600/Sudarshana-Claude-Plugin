@@ -78,16 +78,25 @@ SKILL.md ("How to reason through any question") applied to a count. Common Paras
 3. **Then the occupants and aspects (stage 2).** Malefics in a house of people (the 3rd, the 5th) give drive but reduce
    their number; benefics and benefic aspects add.
 4. **A graha speaks for its own houses first.** Read an occupant for the houses it rules before the house it sits in.
-5. **Sex**: weigh every influence on the matter, never one graha alone: the grahas aspecting the house (give them
-   weight), those in it, its lord, and the karakas (natural and chara). Add up the male and the female side, each graha
-   by its strength (Shadbala as % of its required rupas); the heavier side gives the sex, and a close balance is said so.
+5. **Sex**: a weighing of every pointer, never one graha alone, in both the D-1 and the matter's varga (D-3 for
+   siblings, D-7 for children).
 
    | Male | Female | Neuter |
    |---|---|---|
-   | Sun, Mars, Jupiter; Ketu counts with Mars | Moon, Venus | Mercury, Saturn; Rahu counts with Saturn |
+   | Sun, Mars, Jupiter; Ketu counts with Mars | Moon, Venus | Mercury, Saturn, Rahu |
 
-   A neuter graha has no sex of its own: it takes the sex of the grahas conjoined with it or aspecting it (the stronger
-   side if both); only when nothing joins or aspects it, the sign it is in (odd male, even female).
+   a. **List every pointer first**, a table for each chart, a row for each:
+      - the grahas in the matter's house;
+      - the grahas aspecting it, with their virupas (`chart_table` aspects);
+      - the house lord; in the varga, both the varga's own house lord and where the natal house lord falls, with the
+        grahas that join it there;
+      - the natural karaka and the chara karaka, in each chart.
+   b. **Resolve every neuter graha in each chart on its own**: it takes the sex of the grahas conjoined with it first,
+      else of those aspecting it; only when none, its sign (odd male, even female). Its sex can differ between charts.
+   c. **Weigh**: a graha in the house, the lord and a karaka count 100 × its Shadbala % of its required rupas; an aspect
+      counts its virupas × that Shadbala %. Rahu takes Saturn's Shadbala, Ketu Mars's.
+   d. **Verdict only when both tables are complete.** The heavier side gives the sex; a close balance is said so. A
+      varga with pointers on both sides is "split", not "against".
 
 6. **Counts are a cross-check.** A bindu count (Mars's in the 3rd, Jupiter's in the 5th) never decides on its own.
 7. **Say how sure**: "most likely", with the other possibility.
