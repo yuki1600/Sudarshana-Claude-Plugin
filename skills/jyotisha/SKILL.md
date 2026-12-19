@@ -92,6 +92,7 @@ its strength. Never one alone (references/reading-factors.md).
 | The question is about | Tools |
 |---|---|
 | Finding a chart | `list_charts` (a saved one, with its folder, or one folder's charts; source library for a famous one), `open_chart` (chart "open": the one in the app), `find_place` then `cast_chart` (a birth you are told; no date: now, for a prasna), `save_chart` (only when asked; its folder saves it into one), `move_chart` (a saved chart to another folder, only when asked) |
+| The person's life facts | `fill_predictions` (into the chart's Predictions tab; unasked, below) |
 | A graha, a bhava or an area of life | `graha_details`, `bhava_reading`, `divisional_chart`, `yogas` |
 | Special points, chara karakas, KP | `positions` (upagrahas, special lagnas, sphutas, chara karakas), `kp` |
 | Strength, special degrees | `strengths`, `ashtakavarga`, `chart_table` (aspects, combustion, yuddha, karakas, Pushkara and Mrityu bhagas, sahams …) |
@@ -113,6 +114,11 @@ its strength. Never one alone (references/reading-factors.md).
 - Pass the same chart value to every tool. A chart cast from the open one (a Tajaka year, a transit) comes as
   cast_on_screen with its own reference: use it only when the question is about it.
 - The overview is a start, not the whole reading.
+- Life facts: when a chart is saved or talked about and you know facts of that person's life (told by the user, or found
+  in what they gave or connected: a calendar's birthdays, anniversaries and events, messages, a biography), put them in its
+  Predictions tab with `fill_predictions` without being asked: parents, siblings, marriage and its date, children,
+  education, career, abroad, property, a major illness, each date as far as known; other dated events go in notes. Only
+  what was told or found, never a guess from the chart. Say in a line what you filled in. A new chart is saved first.
 
 ## The answer form
 
